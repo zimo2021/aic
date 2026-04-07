@@ -21,4 +21,9 @@ setup(
             "pytest",
         ],
     },
+    entry_points={
+        "console_scripts": [
+            "run_scene_task = aic_example_policies.scene_task_runner:main",
+        ],
+    },
 )
